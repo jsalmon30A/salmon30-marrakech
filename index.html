@@ -237,7 +237,7 @@ body.admin #prev,body.admin #prev2,body.admin #prev3,body.admin #dreset,body.adm
 <path d="M150 226h100" stroke="#c9a46a" stroke-opacity=".6"/><g fill="#8a1c2c"><circle cx="112" cy="238" r="9"/><circle cx="128" cy="244" r="7" fill="#b02a3c"/><circle cx="288" cy="238" r="9"/><circle cx="272" cy="244" r="7" fill="#b02a3c"/></g><rect y="248" width="400" height="12" fill="#0b0708"/></svg>
 <div class="box"><b>Convocation</b><span><span class="nm"></span>, tu es convoqué·e à comparaître devant le tribunal de Juliette, en tant que témoin, juré·e ou avocat·e de la défense. Les 20 ans de l'accusée ont été déclarés disparus. Sa trentaine commence ce soir, après le verdict.</span></div>
 <div class="box"><b>Dress code : deuil chic</b><span>Tout en noir, avec dentelle, voile, perles ou un détail argenté. Les bougies et les roses sont fournies.</span></div>
-<div class="box"><b>Chefs d'accusation</b><ul><li>Avoir quitté la vingtaine sans préavis.</li><li>Récidive du « c'est la dernière fois que je sors ».</li><li>Refus répété de grandir, circonstance aggravante.</li><li>Dissimulation de preuves : des photos d'avant 2020.</li></ul></div>
+<div class="box"><b>Chefs d'accusation</b><ul><li>Avoir quitté la vingtaine sans préavis.</li><li>Récidive du « c'est la dernière fois que je sors ».</li><li>Refus répété de grandir, circonstance aggravante.</li><li>Dissimulation de preuves : des photos d'avant 2020.</li><li>Passage en mode avion dans une ville inconnue, puis fugue loin du groupe.</li><li>Annonce de son mariage seulement 3 jours avant la cérémonie.</li><li>Aller-retour à Paris en pleine vacances, uniquement pour voir un crush qui était en couple.</li></ul></div>
 <div class="box"><b>Déroulé de la soirée</b><div class="prog"><span>21 h</span><span>Entrée du cortège et veillée aux bougies</span><span>21 h 30</span><span>Ouverture du procès, témoignages</span><span>22 h 15</span><span>Plaidoiries, délibéré et verdict</span><span>22 h 45</span><span>La pioche des gages</span></div></div>
 <div class="box"><b>À préparer</b><span>Un éloge funèbre de 20 secondes pour la vingtaine de Juliette. Drôle, tendre ou très mauvais, tout est accepté.</span></div>
 <div class="box"><b>Tes photos de la soirée</b><span>Envoie tes meilleures photos. Elles restent secrètes et seront dévoilées demain matin à 9 h dans « En mémoire de l'enterrement de la vingtaine ». Tu ne pourras ni les revoir ni les supprimer.</span><input type="file" id="pf" accept="image/*" multiple hidden><button class="cta" id="pbtn" type="button">Ajouter des photos</button><div class="upl-st" id="pst" role="status" aria-live="polite"></div><span class="small">En envoyant des photos, tu acceptes qu'elles soient visibles par tous les invités jusqu'au 24 décembre.</span></div>
@@ -307,7 +307,7 @@ body.admin #prev,body.admin #prev2,body.admin #prev3,body.admin #dreset,body.adm
 <figure class="pic" style="--r:2deg"><img data-pic="pull" alt="Juliette petite en pull vert, souriante"><figcaption>Pilote en herbe, sourire garanti</figcaption></figure><button class="cta" id="q-addr" type="button">Revoir l'adresse du riad</button><button class="ghost pushbtn" type="button">🔔 Activer les notifications</button><p class="small pushmsg" hidden></p><button class="ghost adm" id="qrs" type="button">Réinitialiser (admin)</button><button class="ghost adm" id="q-b" type="button">Retour au prototype</button></section>
 
 <section class="dz" id="anec" hidden>
-<p class="dk">Dimanche 20 décembre · 16 h</p><h2>Les anecdotes du quad</h2>
+<p class="dk">Dimanche 20 décembre · 17 h 30</p><h2>Les anecdotes du quad</h2>
 <div class="sc"><svg viewBox="0 0 400 170" aria-hidden="true"><rect width="400" height="170" fill="#f3dcc0"/><path d="M0 130q90-34 190-6t210-12V170H0z" fill="#e2a470"/><g fill="#fff8ec" stroke="#3b2416" stroke-width="3"><path d="M40 28h120a12 12 0 0 1 12 12v34a12 12 0 0 1-12 12H90l-24 20V86H40a12 12 0 0 1-12-12V40a12 12 0 0 1 12-12z"/><path d="M230 52h124a12 12 0 0 1 12 12v30a12 12 0 0 1-12 12h-14v18l-24-18H230a12 12 0 0 1-12-12V64a12 12 0 0 1 12-12z"/></g><g fill="#b8552e"><circle cx="64" cy="58" r="5"/><circle cx="94" cy="58" r="5"/><circle cx="124" cy="58" r="5"/><circle cx="256" cy="80" r="5"/><circle cx="286" cy="80" r="5"/><circle cx="316" cy="80" r="5"/></g></svg></div>
 <p>Bienvenue au mur des souvenirs, <span class="nm"></span>. Raconte ton moment le plus drôle, le plus inattendu ou le plus mémorable de l'après-midi. On rit avec toi, jamais de toi.</p>
 <div class="rev"><p class="dk" style="color:#f2a0a6">Le défi</p><h3>Sans les mots interdits</h3><p>Raconte ton anecdote <b>sans utiliser les mots « quad », « désert » ni « chute »</b>. Sois créatif(ve) !</p></div>
@@ -371,8 +371,8 @@ const GUESTS=[
  {n:"Bastien",f:"",h:"14:40",d:"2026-12-18"},
  {n:"Romain",f:"",h:"21:40",d:"2026-12-18"},
  {n:"Julie",f:"",h:"21:40",d:"2026-12-18"},
- {n:"Laurine",f:"",h:"12:00",d:"2026-12-18",nb:1},
- {n:"Anthony",f:"",h:"12:00",d:"2026-12-18",nb:1}];
+ {n:"Laurine",f:"",h:"16:05",d:"2026-12-18"},
+ {n:"Anthony",f:"",h:"16:05",d:"2026-12-18"}];
 const $=id=>document.getElementById(id);
 const ADMIN=/[?&]admin/.test(location.search);if(ADMIN)document.body.classList.add("admin");
 const sel=$("g");GUESTS.forEach((g,i)=>sel.add(new Option(g.n,i)));
@@ -455,7 +455,7 @@ async function loadGal(){const g=$("gg");g.innerHTML="";items=[];$("gst").textCo
 async function openLb(i){lbc=(i+items.length)%items.length;const me=lbc;$("lb").hidden=false;const im=$("lbi");im.src=items[lbc].t;try{const r=await sign([items[lbc].f]);const u=r[0]&&r[0].signedURL;if(u&&!$("lb").hidden){const full=SB+"/storage/v1"+u;const t=new Image();t.onload=()=>{if(lbc===me)im.src=full};t.src=full}}catch(e){}}
 $("lbx").onclick=()=>{$("lb").hidden=true};$("lbn").onclick=()=>openLb(lbc+1);$("lbp").onclick=()=>openLb(lbc-1);
 addEventListener("keydown",e=>{if($("lb").hidden)return;if(e.key==="Escape")$("lb").hidden=true;if(e.key==="ArrowRight")openLb(lbc+1);if(e.key==="ArrowLeft")openLb(lbc-1)});
-let desertOn=false,vw=null;const DESERT_AT=new Date("2026-12-19T13:00:00+01:00").getTime();
+let desertOn=false,vw=null;const DESERT_AT=new Date("2026-12-19T14:30:00+01:00").getTime();
 function hideAll(){night=false;galOn=false;soukOn=false;desertOn=false;vw=null;["night","gal","souk","desert","pass","bingo","pre","arrival","lb","defi","quad","anec","majo","mis","fin"].forEach(i=>$(i).hidden=true);document.body.classList.remove("dark","sk","ds","pp")}
 function leave(){hideAll();if(landed)$("arrival").hidden=false;else $("pre").hidden=false}
 function showGal(on){if(!on){leave();return}hideAll();galOn=true;vw="gal";$("gal").hidden=false;document.body.classList.add("dark");window.scrollTo(0,0);loadGal()}
@@ -486,8 +486,8 @@ try{const sv=localStorage.getItem("j30g");if(sv!==null&&GUESTS[sv]&&!GUESTS[sv].
 sel.addEventListener("change",()=>{try{if(GUESTS[sel.value].nb)localStorage.removeItem("j30g");else localStorage.setItem("j30g",sel.value)}catch(e){}});
 
 function nav(n){if(n==="arrival"){hideAll();$("arrival").hidden=false}else if(n==="night")showNight(true);else if(n==="gal")showGal(true);else if(n==="souk")showSouk(true);else if(n==="desert")showDesert(true);else if(n==="passport")showPassport(true);else if(n==="bingo")showBingo(true);else if(["defi","quad","anec","majo","mis","fin"].includes(n))showPage(n)}
-const BINGO_AT=new Date("2026-12-19T10:30:00+01:00").getTime(),DEFI_AT=new Date("2026-12-19T19:00:00+01:00").getTime(),QUAD_AT=new Date("2026-12-20T08:00:00+01:00").getTime(),ANEC_AT=new Date("2026-12-20T16:00:00+01:00").getTime(),MAJO_AT=new Date("2026-12-21T09:00:00+01:00").getTime();
-const CH=[["arrival",0,"Ton arrivée à Marrakech","Adresse du riad"],["night",SOIREE,"Le procès de ma vingtaine","18 déc. · 21 h"],["gal",GAL_AT,"En mémoire de l'enterrement de la vingtaine","19 déc. · 9 h"],["bingo",BINGO_AT,"Le bingo de Marrakech","19 déc. · 10 h 30"],["desert",DESERT_AT,"L'énigme du désert","19 déc. · 13 h"],["defi",DEFI_AT,"Le défi photo du désert","19 déc. · 19 h"],["quad",QUAD_AT,"Debout, les pilotes !","20 déc. · 8 h"],["souk",SOUK,"Balade dans le souk","20 déc. · 10 h"],["anec",ANEC_AT,"Les anecdotes du quad","20 déc. · 16 h"],["majo",MAJO_AT,"Le secret du jardin","21 déc. · 9 h"]];
+const BINGO_AT=new Date("2026-12-19T10:30:00+01:00").getTime(),DEFI_AT=new Date("2026-12-19T19:00:00+01:00").getTime(),QUAD_AT=new Date("2026-12-20T08:00:00+01:00").getTime(),ANEC_AT=new Date("2026-12-20T17:30:00+01:00").getTime(),MAJO_AT=new Date("2026-12-21T09:00:00+01:00").getTime();
+const CH=[["arrival",0,"Ton arrivée à Marrakech","Adresse du riad"],["night",SOIREE,"Le procès de ma vingtaine","18 déc. · 21 h"],["gal",GAL_AT,"En mémoire de l'enterrement de la vingtaine","19 déc. · 9 h"],["bingo",BINGO_AT,"Le bingo de Marrakech","19 déc. · 10 h 30"],["desert",DESERT_AT,"L'énigme du désert","19 déc. · 14 h 30"],["defi",DEFI_AT,"Le défi photo du désert","19 déc. · 19 h"],["quad",QUAD_AT,"Debout, les pilotes !","20 déc. · 8 h"],["souk",SOUK,"Balade dans le souk","20 déc. · 10 h"],["anec",ANEC_AT,"Les anecdotes du quad","20 déc. · 17 h 30"],["majo",MAJO_AT,"Le secret du jardin","21 déc. · 9 h"]];
 const DONEL={desert:["enigma:desert","Résolu ✓"],defi:["photo:challenge","Défi relevé ✓"],quad:["quad:ready","Prêt ✓"],anec:["anecdote:posted","Publiée ✓"],majo:["escape:done","Réussi ✓"]};
 function openCarnet(){const L=$("cl");L.innerHTML="";
  const add=(ti,sb,ok,fn,pin)=>{const b=document.createElement("button");b.type="button";b.className="ch";if(pin)b.style.borderColor="#b8552e";b.innerHTML="<span></span><small></small>";b.firstChild.textContent=ti;b.lastChild.textContent=sb;if(ok)b.onclick=()=>{manual=true;$("cn").hidden=true;fn()};else b.disabled=true;L.appendChild(b)};
@@ -574,7 +574,7 @@ const STAMPS=[
  {id:"desert",t:"Le mystère du désert",txt:"Tu as lu entre les dunes. Le désert n'a plus de secret pour toi.",cond:"Résoudre l'énigme du désert du samedi 19 décembre."},
  {id:"nuit",t:"La nuit sous les étoiles",txt:"Sous un ciel immense, la nuit t'a offert ses plus belles étoiles.",cond:"Relever le défi photo de la soirée dans le désert."},
  {id:"quad",t:"L'aventurier du quad",txt:"Le sable dans les cheveux, le vent dans le sourire : tu as dompté la piste.",cond:"Valider ta préparation avant l'aventure en quad du dimanche 20 décembre."},
- {id:"conte",t:"Le conteur d'anecdotes",txt:"Une histoire, un fou rire, et la légende est écrite.",cond:"Publier ton anecdote après le quad, le dimanche à 16 h."},
+ {id:"conte",t:"Le conteur d'anecdotes",txt:"Une histoire, un fou rire, et la légende est écrite.",cond:"Publier ton anecdote après le quad, le dimanche à 17 h 30."},
  {id:"majo",t:"L'enquêteur du Jardin Majorelle",txt:"Rien n'échappe à ton œil. Le jardin t'a confié son secret.",cond:"Terminer l'escape game du lundi 21 décembre."}];
 function loadP(){return Me.get("passport",{})}
 function saveP(o){Me.set("passport",o)}
@@ -729,7 +729,7 @@ $("qrs").onclick=()=>{Me.set("quad",{});renderQuad()};
 // ---- Anecdotes ----
 const EMO=["😂","❤️","👏","🤯"],BAN=/\b(quads?|deserts?|chutes?)\b/;
 let anBusy=false;
-function renderAnec(){const open=ADMIN||Date.now()>=ANEC_AT;$("anform").hidden=!open;$("anref").hidden=!open;$("anok").hidden=true;if(open)loadAnec();else{$("ans2").textContent="Le mur s'ouvre dimanche à 16 h.";$("aw").innerHTML=""}}
+function renderAnec(){const open=ADMIN||Date.now()>=ANEC_AT;$("anform").hidden=!open;$("anref").hidden=!open;$("anok").hidden=true;if(open)loadAnec();else{$("ans2").textContent="Le mur s'ouvre dimanche à 17 h 30.";$("aw").innerHTML=""}}
 async function loadAnec(quiet){if(anBusy)return;anBusy=true;const W=$("aw");if(!quiet)$("ans2").textContent="Chargement du mur…";
  try{const r=await fetch(SB+"/rest/v1/anecdotes?select=id,created_at,auteur,titre,texte,emo&order=created_at.desc&limit=200",{headers:H()});if(!r.ok)throw new Error(r.status);const L=await r.json(),R=Me.get("react",{});
   W.innerHTML="";L.forEach(a=>{const c=document.createElement("article");c.className="an";const by=document.createElement("div");by.className="by";by.textContent=(a.auteur||"Anonyme")+" · "+fdate(a.created_at);c.appendChild(by);
@@ -747,7 +747,7 @@ $("anpub").onclick=async()=>{const t=$("ant").value.trim(),ti=$("anti").value.tr
  $("anpub").disabled=true;m.textContent="Publication…";
  try{const r=await fetch(SB+"/rest/v1/anecdotes",{method:"POST",headers:H({"Content-Type":"application/json",Prefer:"return=minimal"}),body:JSON.stringify({auteur:au,titre:ti,texte:t})});
   if(!r.ok)throw new Error(r.status);$("ant").value="";$("anti").value="";m.textContent="";$("anok").hidden=false;burst($("anec"),"✦",18);Game.emit("anecdote:posted");loadAnec(true)}
- catch(e){m.textContent=/^(401|403)$/.test(String(e.message))?"Le mur n'est pas encore ouvert. Réessaie à 16 h.":"L'anecdote n'a pas pu partir. Vérifie ta connexion et réessaie."}
+ catch(e){m.textContent=/^(401|403)$/.test(String(e.message))?"Le mur n'est pas encore ouvert. Réessaie à 17 h 30.":"L'anecdote n'a pas pu partir. Vérifie ta connexion et réessaie."}
  $("anpub").disabled=false};
 // ---- Escape game Majorelle ----
 const MS=[
