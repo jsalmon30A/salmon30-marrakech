@@ -23,8 +23,8 @@ const MAX_LATE_MS=12*3600e3;
 // Missions secrètes : envoyées 40 minutes après l'arrivée de chacun (arrivée prévue + 40 min)
 const ARR={"Juliette":"2026-12-18T09:20","Quentin":"2026-12-18T09:20","Adèle":"2026-12-18T19:30","Justine":"2026-12-18T14:40","Matéo":"2026-12-18T23:00","Pierre":"2026-12-18T14:40","Kevin":"2026-12-18T14:40","Bastien":"2026-12-18T14:40","Romain":"2026-12-18T21:40","Julie":"2026-12-18T21:40","Laurine":"2026-12-18T16:25","Anthony":"2026-12-18T16:25"};
 const MISSION_DELAY_MS=40*60e3;
-// Départs de Marrakech (heure du Maroc), à compléter : "Prénom":"2026-12-22T11:30". Notification 30 minutes avant le décollage.
-const DEP={"Adèle":"2026-12-22T11:55","Justine":"2026-12-21T18:40","Quentin":"2026-12-22T09:20","Bastien":"2026-12-22T14:25","Romain":"2026-12-21T14:35","Julie":"2026-12-21T14:35","Kevin":"2026-12-22T11:10"};
+// Matéo, Pierre, Laurine, Anthony : heure provisoire 12h30 le 22/12 (à remplacer par le vrai vol). Départs de Marrakech (heure du Maroc), à compléter : "Prénom":"2026-12-22T11:30". Notification 30 minutes avant le décollage.
+const DEP={"Juliette":"2026-12-22T09:20","Adèle":"2026-12-22T11:55","Justine":"2026-12-21T18:40","Quentin":"2026-12-22T09:20","Bastien":"2026-12-22T14:25","Romain":"2026-12-21T14:35","Julie":"2026-12-21T14:35","Kevin":"2026-12-22T11:10","Matéo":"2026-12-22T12:30","Pierre":"2026-12-22T12:30","Laurine":"2026-12-22T12:30","Anthony":"2026-12-22T12:30"};
 const FIN_LEAD_MS=30*60e3;
 const nrm=t=>(t||"").normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
 async function rpc(fn,args){const r=await fetch(SB+"/rest/v1/rpc/"+fn,{method:"POST",headers:{apikey:ANON,Authorization:"Bearer "+ANON,"Content-Type":"application/json"},body:JSON.stringify(args)});if(!r.ok)throw new Error(fn+" "+r.status);const t=await r.text();return t?JSON.parse(t):null}
@@ -64,7 +64,7 @@ if(TEST!=="oui"){
 
 // Message de fin de voyage : 30 minutes avant le décollage de chacun
 if(TEST!=="oui"){
- for(const [g0,d] of Object.entries(DEP)){const g=nrm(g0),id="fin_"+g,t=Date.parse(d+":00+01:00")-FIN_LEAD_MS;
+ for(const [g0,d] of Object.entries(DEP)){const g=nrm(g0);if(g==="juliette")continue;const id="fin_"+g,t=Date.parse(d+":00+01:00")-FIN_LEAD_MS;
   if(!(now>=t&&now-t<=MAX_LATE_MS)||sent.has(id))continue;
   const mine=subs.filter(x=>nrm(x.guest)===g);let ok=0,ko=0;
   for(const sub of mine){const payload=JSON.stringify({title:"Merci pour ce voyage 🧡",body:sub.guest+", un message de Juliette t'attend dans l'app. Joyeux Noël !",tag:id,url:"./?p=fin"});
