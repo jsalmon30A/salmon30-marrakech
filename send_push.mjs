@@ -2,7 +2,7 @@
 import webpush from "web-push";
 const SB=process.env.SB_URL||"https://jbalwfcedhchozxpynxu.supabase.co";
 const ANON="sb_publishable_oHmX_3pfr8tw9QZLDisLhA_g9kvTIS8";
-const PUBLIC="BOBZCPUmiBfkUVsizrjO127lwLjkgD0EnoYGR4Gx7-cXrvPYqcWMOg0G5I-V0bh7TmDj-bengcNKNzyRYycuEx4";
+const PUBLIC="BP2FDmX6d84_CYIxpOVWBozN74u6_h9pnFk_bAdxL6zQYxXDsEKEJNTHJz9YoFXaMxvRcvlDKekAwBOfBrEdToY";
 const {SEND_KEY,VAPID_PRIVATE,TEST,TEST_NAME,DRY}=process.env;
 if(!SEND_KEY||!VAPID_PRIVATE){console.error("Secrets manquants : SEND_KEY et VAPID_PRIVATE.");process.exit(1)}
 webpush.setVapidDetails("https://jsalmon30a.github.io/salmon30-marrakech/",PUBLIC,VAPID_PRIVATE);
@@ -13,15 +13,15 @@ const SLOTS=[
  {id:"bingo",at:"2026-12-19T10:30:00+01:00",title:"Le bingo de Marrakech",body:"{n}, le bingo est ouvert. À toi de jouer pendant ces trois jours."},
  {id:"desert",at:"2026-12-19T14:30:00+01:00",title:"L'énigme du désert",body:"{n}, une énigme vient d'arriver. Sauras-tu deviner la surprise de ce soir ?"},
  {id:"defi",at:"2026-12-19T19:00:00+01:00",title:"Le défi photo du désert",body:"{n}, ton défi photo est prêt. La révélation arrive demain matin."},
- {id:"quad",at:"2026-12-20T08:00:00+01:00",title:"Debout, les pilotes !",body:"{n}, prépare-toi pour l'aventure. La révélation du défi photo t'attend aussi."},
+ {id:"quad",at:"2026-12-20T14:00:00+01:00",title:"Détente au riad",body:"{n}, cet après-midi : piscine chauffée et temps libre. Hammam ou massage pour ceux qui veulent."},
  {id:"souk",at:"2026-12-20T10:00:00+01:00",title:"Balade dans le souk",body:"{n}, on se perd dans la médina ce matin. Ta balade est ouverte."},
- {id:"anec",at:"2026-12-20T17:30:00+01:00",title:"Les anecdotes du quad",body:"{n}, raconte ton moment le plus drôle. Le mur des anecdotes est ouvert."},
+ {id:"anec",at:"2026-12-20T17:30:00+01:00",title:"Les anecdotes du week-end",body:"{n}, raconte ton moment le plus drôle. Le mur des anecdotes est ouvert."},
  {id:"majo",at:"2026-12-21T09:00:00+01:00",title:"Le secret du jardin",body:"{n}, ta mission au Jardin Majorelle commence. Ouvre l'app."},
  {id:"missions",at:"2026-12-21T14:00:00+01:00",title:"La cérémonie des missions secrètes",body:"{n}, les missions vont être dévoilées. Rendez-vous dans l'app."}
 ];
 const MAX_LATE_MS=12*3600e3;
 // Missions secrètes : envoyées 40 minutes après l'arrivée de chacun (arrivée prévue + 40 min)
-const ARR={"Juliette":"2026-12-18T09:20","Quentin":"2026-12-18T09:20","Adèle":"2026-12-18T19:30","Justine":"2026-12-18T14:40","Matéo":"2026-12-18T23:05","Pierre":"2026-12-18T14:40","Kevin":"2026-12-18T14:40","Bastien":"2026-12-18T14:40","Romain":"2026-12-18T21:40","Julie":"2026-12-18T21:40","Laurine":"2026-12-18T16:05","Anthony":"2026-12-18T16:05"};
+const ARR={"Juliette":"2026-12-18T09:20","Quentin":"2026-12-18T09:20","Adèle":"2026-12-18T19:30","Justine":"2026-12-18T14:40","Matéo":"2026-12-18T23:00","Pierre":"2026-12-18T14:40","Kevin":"2026-12-18T14:40","Bastien":"2026-12-18T14:40","Romain":"2026-12-18T21:40","Julie":"2026-12-18T21:40","Laurine":"2026-12-18T16:25","Anthony":"2026-12-18T16:25"};
 const MISSION_DELAY_MS=40*60e3;
 // Départs de Marrakech (heure du Maroc), à compléter : "Prénom":"2026-12-22T11:30". Notification 30 minutes avant le décollage.
 const DEP={"Adèle":"2026-12-22T11:55","Justine":"2026-12-21T18:40","Quentin":"2026-12-22T09:20","Bastien":"2026-12-22T14:25","Romain":"2026-12-21T14:35","Julie":"2026-12-21T14:35","Kevin":"2026-12-22T11:10"};
