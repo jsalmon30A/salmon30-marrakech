@@ -800,7 +800,7 @@ $("mrevsim").onclick=()=>ceremony([{guest:"Pierre",titre:"Le toast collectif",co
 
 // ---- Page de fin : merci, souvenirs, Noël ----
 // Heures de décollage (heure du Maroc, +01:00), à compléter : "Prénom":"2026-12-22T11:30". La page s'ouvre 30 minutes avant.
-const DEP={"Adèle":"2026-12-22T11:55","Justine":"2026-12-21T18:40","Quentin":"2026-12-22T09:20","Bastien":"2026-12-22T14:25","Romain":"2026-12-21T14:35","Julie":"2026-12-21T14:35","Kevin":"2026-12-22T11:10","Matéo":"2026-12-22T12:30","Pierre":"2026-12-22T12:30","Laurine":"2026-12-22T12:30","Anthony":"2026-12-22T12:30"};
+const DEP={"Juliette":"2026-12-22T09:20","Adèle":"2026-12-22T11:55","Justine":"2026-12-21T18:40","Quentin":"2026-12-22T09:20","Bastien":"2026-12-22T14:25","Romain":"2026-12-21T14:35","Julie":"2026-12-21T14:35","Kevin":"2026-12-22T11:10","Matéo":"2026-12-22T12:30","Pierre":"2026-12-22T12:30","Laurine":"2026-12-22T12:30","Anthony":"2026-12-22T12:30"};
 const FIN_DEFAULT=new Date("2026-12-22T12:00:00+01:00").getTime(),FIN_LEAD_MS=30*60e3;
 function finAt(){if(nm()==="Juliette")return Infinity;const d=DEP[nm()];return d?Date.parse(d+":00+01:00")-FIN_LEAD_MS:FIN_DEFAULT}
 // Messages personnels : "Prénom":{h:"Titre",t:"Texte"} (à écrire avec Juliette)
@@ -853,4 +853,9 @@ pick();tick();setInterval(tick,1000);
 try{const pp=localStorage.getItem("j30pp");if(pp){localStorage.removeItem("j30pp");setTimeout(()=>{landed=true;tick();manual=true;nav("fin")},400)}}catch(e){}
 try{const mp=localStorage.getItem("j30mp");if(mp){localStorage.removeItem("j30mp");Me.set("mcode",mp);setTimeout(()=>{landed=true;tick();manual=true;nav("mis")},400)}}catch(e){}
 </script>
-<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script></body></html>
+<script>if("serviceWorker" in navigator)addEventListener("load",()=>navigator.serviceWorker.register("sw.js").catch(()=>{}))</script><div id="wm" hidden style="position:fixed;inset:0;z-index:99999;background:rgba(28,20,22,.94);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;padding:24px;overflow:auto"><p style="color:#f6d79a;font-size:20px;margin:0 0 8px;text-align:center;font-family:Georgia,serif">Qui es-tu ?</p><div id="wml" style="display:flex;flex-direction:column;gap:8px;width:min(320px,100%)"></div><button id="wmx" type="button" style="margin-top:8px;background:none;border:0;color:#d8c9b6;font-size:14px;text-decoration:underline">Annuler</button></div>
+<button id="wmb" type="button" style="position:fixed;left:8px;bottom:8px;z-index:99998;background:rgba(28,20,22,.55);color:#f3e6d3;border:0;border-radius:14px;padding:5px 10px;font-size:11px;opacity:.75">Pas toi ? Changer de prénom</button>
+<script>(function(){try{var w=document.getElementById("wm"),l=document.getElementById("wml");
+GUESTS.forEach(function(g,i){if(g.nb)return;var b=document.createElement("button");b.type="button";b.textContent=g.n.split(" (")[0];b.style.cssText="padding:12px;border-radius:12px;border:0;font-size:17px;background:#f3e6d3;color:#2b1c1f";b.onclick=function(){try{localStorage.setItem("j30g",String(i))}catch(e){}w.hidden=true;var s=document.getElementById("g");s.value=String(i);s.dispatchEvent(new Event("change"));try{back()}catch(e){}window.scrollTo(0,0)};l.appendChild(b)});
+document.getElementById("wmb").onclick=function(){w.hidden=false};if(/[?&]choisir/.test(location.search))w.hidden=false;document.getElementById("wmx").onclick=function(){w.hidden=true}}catch(e){}})()</script>
+</body></html>
